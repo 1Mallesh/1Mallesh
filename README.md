@@ -221,6 +221,17 @@ A full-stack multi-vendor e-commerce application with separate customer, vendor 
 - ⚙️ [Backend Repository](https://github.com/1Mallesh/m-cart-nest-bed)
 
 ---
+## 📄 Resume
+
+<p align="center">
+  <a href="https://github.com/1Mallesh/1Mallesh/blob/main/Malllesh.N.%20Resume_1790416136116_Mallesh.N.pdf">
+    <img src="https://img.shields.io/badge/Download-My_Resume-2EA44F?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download Resume" />
+  </a>
+</p>
+
+<p align="center">
+  Open my resume to explore my technical skills, professional experience, projects, and qualifications.
+</p>
 
 ## 📊 GitHub Statistics
 
