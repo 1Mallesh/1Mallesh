@@ -1,35 +1,30 @@
 # 👋 Hi, I'm Mallesh N
 
-### 💻 Full Stack Developer | React.js | Next.js | Node.js | NestJS
+\<h3 align="center">🚀 Full Stack Developer | React.js | Next.js | Node.js | NestJS\</h3>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;React.js+%7C+Next.js+Developer;Node.js+%7C+NestJS+Developer;Building+Scalable+Web+Applications" alt="Typing SVG" />
-</p>
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=750&lines=Full+Stack+JavaScript+Developer;React.js+%7C+Next.js+Developer;Node.js+%7C+NestJS+Developer;MongoDB+%7C+REST+API+Developer;Building+Scalable+Web+Applications](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=24\&pause=1000\&color=00F7FF\&center=true\&vCenter=true\&width=750\&lines=Full+Stack+JavaScript+Developer;React.js+%7C+Next.js+Developer;Node.js+%7C+NestJS+Developer;MongoDB+%7C+REST+API+Developer;Building+Scalable+Web+Applications)" alt="Animated Typing SVG" /> \</p>
 
-<p align="center">
-  <a href="https://malleshportfolio-next-js-mongodb.netlify.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-blue?style=for-the-badge&logo=googlechrome" />
-  </a>
-  <a href="https://github.com/1Mallesh">
-    <img src="https://img.shields.io/badge/GitHub-1Mallesh-black?style=for-the-badge&logo=github" />
-  </a>
-  <a href="mailto:malleshbitm460@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-red?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
+\<p align="center">   \<a href="[https://malleshportfolio-next-js-mongodb.netlify.app/](https://malleshportfolio-next-js-mongodb.netlify.app/)">     \<img src="[https://img.shields.io/badge/🌐\_Portfolio-Visit_Website-00C7B7?style=for-the-badge](https://img.shields.io/badge/🌐_Portfolio-Visit_Website-00C7B7?style=for-the-badge)" />   \</a>   \<a href="[https://github.com/1Mallesh](https://github.com/1Mallesh)">     \<img src="[https://img.shields.io/badge/GitHub-1Mallesh-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-1Mallesh-181717?style=for-the-badge\&logo=github)" />   \</a>   \<a href="mailto\:malleshbitm460\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+
+\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=1Mallesh&label=Profile%20Views&color=blueviolet&style=for-the-badge](https://komarev.com/ghpvc/?username=1Mallesh\&label=Profile%20Views\&color=blueviolet\&style=for-the-badge)" /> \</p>
 
 ---
 
-## 🙋‍♂️ About Me
+## 🧑‍💻 About Me
 
-- 👨‍💻 I'm a Full Stack Developer passionate about building modern and responsive web applications.
-- ⚛️ Experienced in frontend development using React.js and Next.js.
-- 🚀 Working with backend technologies like Node.js, NestJS and Express.js.
-- 🗄️ Experience working with MongoDB, PostgreSQL and MySQL.
-- 🛒 Developed a multi-vendor e-commerce application with customer, vendor and admin functionality.
-- 🔌 Interested in designing REST APIs and scalable backend architectures.
-- 🤖 Using AI-powered development tools to improve productivity and development workflows.
-- 🌱 Continuously learning new technologies and improving my development skills.
+\<img align="right" alt="Coding Animation" width="300" src="[https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)" />
+
+- 👨‍💻 Full Stack JavaScript Developer.
+- ⚛️ Experienced in React.js and Next.js.
+- 🚀 Backend development with Node.js and NestJS.
+- 🗄️ Working with MongoDB, PostgreSQL and MySQL.
+- 🔌 Experienced in REST API integration and development.
+- 🔐 Interested in JWT authentication and role-based access control.
+- 🛒 Building real-world multi-vendor e-commerce applications.
+- 🤖 Exploring AI-powered development tools.
+- 🌱 Always learning and improving my development skills.
+
+\<br clear="right"/>
 
 ---
 
@@ -37,79 +32,72 @@
 
 ### 🎨 Frontend Development
 
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="55" title="HTML5" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="55" title="CSS3" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="55" title="JavaScript" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="55" title="TypeScript" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="55" title="React.js" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="55" title="Next.js" />
-</p>
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,redux,tailwind,bootstrap&theme=dark](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,redux,tailwind,bootstrap\&theme=dark)" />
+\</p>
 
-**HTML5 • CSS3 • JavaScript • TypeScript • React.js • Next.js**
+
+
+\
+
 
 ### ⚙️ Backend Development
 
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="55" title="Node.js" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg" width="55" title="NestJS" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" width="55" title="Express.js" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" width="55" title="NPM" />
-</p>
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,nestjs,express,npm&theme=dark](https://skillicons.dev/icons?i=nodejs,nestjs,express,npm\&theme=dark)" />
+\</p>
 
-**Node.js • NestJS • Express.js • REST APIs • NPM**
+
+
+\
+
 
 ### 🗄️ Database Technologies
 
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="55" title="MongoDB" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="55" title="PostgreSQL" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="55" title="MySQL" />
-</p>
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis&theme=dark](https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis\&theme=dark)" />
+\</p>
 
-**MongoDB • PostgreSQL • MySQL**
 
-### ☁️ DevOps & Cloud Technologies
+\
 
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="65" title="AWS" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="55" title="Docker" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" width="55" title="Kubernetes" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="55" title="Git" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="55" title="GitHub" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="55" title="Linux" />
-</p>
 
-**AWS • Docker • Kubernetes • Git • GitHub • Linux • CI/CD • GitHub Actions**
+### ☁️ Cloud & DevOps
 
-### 🤖 AI & AI-Powered Development Tools
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=aws,docker,kubernetes,linux,git,github,githubactions,vercel,netlify&theme=dark](https://skillicons.dev/icons?i=aws,docker,kubernetes,linux,git,github,githubactions,vercel,netlify\&theme=dark)" />
+\</p>
 
-<p align="left">
-  <img src="https://cdn.simpleicons.org/anthropic/D97757" width="55" title="Claude AI" />
-  <img src="https://cdn.simpleicons.org/openai/74AA9C" width="55" title="ChatGPT" />
-  <img src="https://cdn.simpleicons.org/githubcopilot/000000" width="55" title="GitHub Copilot" />
-  <img src="https://cdn.simpleicons.org/cursor/000000" width="55" title="Cursor" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="55" title="VS Code" />
-</p>
 
-**Claude AI • ChatGPT • OpenAI Codex • GitHub Copilot • Cursor • VS Code**
 
-### 🛠️ Development & API Tools
+\
 
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" width="55" title="Postman" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swagger/swagger-original.svg" width="55" title="Swagger" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" width="55" title="Figma" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" width="55" title="Jira" />
-</p>
 
-**Postman • Swagger • Figma • Jira**
+### 🤖 AI & Development Tools
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=vscode,figma,postman&theme=dark](https://skillicons.dev/icons?i=vscode,figma,postman\&theme=dark)" />
+&#x20; \<img src="[https://cdn.simpleicons.org/openai/74AA9C](https://cdn.simpleicons.org/openai/74AA9C)" width="48" height="48" alt="OpenAI" />
+&#x20; \<img src="[https://cdn.simpleicons.org/anthropic/D97757](https://cdn.simpleicons.org/anthropic/D97757)" width="48" height="48" alt="Claude" />
+\</p>
+
+
+
+\
+
 
 ---
 
-## 🚀 Featured Project
+## 🚀 Featured Projects
 
 ### 🛒 M-Cart – Multi-Vendor E-Commerce Platform
+
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Full_Stack-E--Commerce-blueviolet?style=for-the-badge](https://img.shields.io/badge/Full_Stack-E--Commerce-blueviolet?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Next.js-Frontend-black?style=for-the-badge&logo=next.js](https://img.shields.io/badge/Next.js-Frontend-black?style=for-the-badge\&logo=next.js)" />
+&#x20; \<img src="[https://img.shields.io/badge/NestJS-Backend-E0234E?style=for-the-badge&logo=nestjs](https://img.shields.io/badge/NestJS-Backend-E0234E?style=for-the-badge\&logo=nestjs)" />
+&#x20; \<img src="[https://img.shields.io/badge/MongoDB-Database-47A248?style=for-the-badge&logo=mongodb](https://img.shields.io/badge/MongoDB-Database-47A248?style=for-the-badge\&logo=mongodb)" />
+\</p>
 
 A full-stack multi-vendor e-commerce application with separate customer, vendor and admin functionalities.
 
@@ -120,21 +108,40 @@ A full-stack multi-vendor e-commerce application with separate customer, vendor 
 - Database: MongoDB
 - API: REST APIs
 
+**Key Features:**
+
+- 🔐 User registration and authentication.
+- 🏪 Vendor registration and management.
+- 📦 Product and category management.
+- 🛒 Shopping cart and order management.
+- 👨‍💼 Admin and vendor dashboards.
+- 🔑 Role-based access control.
+- 📊 Product inventory management.
+- 🚚 Order processing and delivery management.
+
 **Project Links:**
 
-- 🌐 Live Demo: [M-Cart Website](https://m-cart-fed.netlify.app/)
-- 🎨 Frontend Repository: [M-Cart Frontend](https://github.com/1Mallesh/m-cart-next-fed-)
-- ⚙️ Backend Repository: [M-Cart Backend](https://github.com/1Mallesh/m-cart-nest-bed)
+\<p align="left">
+&#x20; \<a href="[https://m-cart-fed.netlify.app/](https://m-cart-fed.netlify.app/)">
+&#x20;   \<img src="[https://img.shields.io/badge/🌐\_Live_Demo-Visit_Now-00C7B7?style=for-the-badge](https://img.shields.io/badge/🌐_Live_Demo-Visit_Now-00C7B7?style=for-the-badge)" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/1Mallesh/m-cart-next-fed-](https://github.com/1Mallesh/m-cart-next-fed-)">
+&#x20;   \<img src="[https://img.shields.io/badge/Frontend-Source_Code-000000?style=for-the-badge&logo=github](https://img.shields.io/badge/Frontend-Source_Code-000000?style=for-the-badge\&logo=github)" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/1Mallesh/m-cart-nest-bed](https://github.com/1Mallesh/m-cart-nest-bed)">
+&#x20;   \<img src="[https://img.shields.io/badge/Backend-Source_Code-E0234E?style=for-the-badge&logo=github](https://img.shields.io/badge/Backend-Source_Code-E0234E?style=for-the-badge\&logo=github)" />
+&#x20; \</a>
+\</p>
 
 ---
 
 ## 🌐 My Portfolio
 
-<p align="center">
-  <a href="https://malleshportfolio-next-js-mongodb.netlify.app/">
-    <img src="https://img.shields.io/badge/Visit%20My%20Portfolio-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
-</p>
+\<p align="center">
+&#x20; \<a href="[https://malleshportfolio-next-js-mongodb.netlify.app/](https://malleshportfolio-next-js-mongodb.netlify.app/)">
+&#x20;   \<img src="[https://img.shields.io/badge/Explore_My_Portfolio-Click_Here-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Explore_My_Portfolio-Click_Here-4285F4?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />
+&#x20; \</a>
+\</p>
 
 Explore my portfolio to learn more about my skills, projects and development experience.
 
@@ -142,50 +149,77 @@ Explore my portfolio to learn more about my skills, projects and development exp
 
 ## 📊 GitHub Statistics
 
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=1Mallesh&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=1Mallesh&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+\<p align="center">
+&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=1Mallesh&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=1Mallesh\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
+&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=1Mallesh&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=1Mallesh\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+\</p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=1Mallesh&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
+\<p align="center">
+&#x20; \<img width="70%" src="[https://streak-stats.demolab.com?user=1Mallesh&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=1Mallesh\&theme=tokyonight\&hide_border=true)" />
+\</p>
 
 ---
 
-## 🐍 GitHub Contribution Snake
+## 📈 Contribution Activity
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/1Mallesh/1Mallesh/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=1Mallesh&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=1Mallesh\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%" />
+\</p>
+
+---
+
+## 🐍 Animated GitHub Contribution Snake
+
+\<p align="center">
+&#x20; \<img src="[https://raw.githubusercontent.com/1Mallesh/1Mallesh/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/1Mallesh/1Mallesh/output/github-contribution-grid-snake-dark.svg)" alt="Animated GitHub Contribution Snake" />
+\</p>
+
+---
+
+## 📚 Currently Learning
+
+- ⚛️ Advanced React.js and Next.js
+- 🚀 NestJS architecture and best practices
+- 🔷 Advanced TypeScript
+- 🍃 MongoDB aggregation and optimization
+- ☁️ AWS and cloud deployment
+- 🏗️ System Design and scalable architectures
+- 🤖 AI-powered development workflows
 
 ---
 
 ## 🤝 Connect With Me
 
-<p align="center">
-  <a href="https://github.com/1Mallesh">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://malleshportfolio-next-js-mongodb.netlify.app/">
-    <img src="https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
-  <a href="mailto:malleshbitm460@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
+\<p align="center">
+&#x20; \<a href="[https://github.com/1Mallesh](https://github.com/1Mallesh)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://malleshportfolio-next-js-mongodb.netlify.app/](https://malleshportfolio-next-js-mongodb.netlify.app/)">
+&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-00C7B7?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-00C7B7?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:malleshbitm460\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+&#x20; \</a>
+\</p>
 
-- 📧 Email: **malleshbitm460@gmail.com**
-- 📱 Mobile: **+91 9901946647**
-- 💻 GitHub: [github.com/1Mallesh](https://github.com/1Mallesh)
-- 🌐 Portfolio: [My Portfolio](https://malleshportfolio-next-js-mongodb.netlify.app/)
+\<p align="center">
+&#x20; 📧 \<b>Email:\</b> malleshbitm460\@gmail.com
+&#x20; \<br/>
+&#x20; 💻 \<b>GitHub:\</b> \<a href="[https://github.com/1Mallesh](https://github.com/1Mallesh)">1Mallesh\</a>
+&#x20; \<br/>
+&#x20; 🌐 \<b>Portfolio:\</b> \<a href="[https://malleshportfolio-next-js-mongodb.netlify.app/](https://malleshportfolio-next-js-mongodb.netlify.app/)">Visit Portfolio\</a>
+\</p>
 
 ---
 
-<p align="center">
-  <b>💙 Thanks for visiting my GitHub profile!</b>
-</p>
+\<h3 align="center">💡 Developer Mindset\</h3>
 
-<p align="center">
-  ⭐ Feel free to explore my repositories and connect with me.
-</p>
+\<p align="center">
+&#x20; \<i>"Building scalable applications, solving real-world problems, and learning something new every day."\</i>
+\</p>
+
+\<h3 align="center">⭐ Thanks for visiting my GitHub profile!\</h3>
+
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&height=100\&section=footer)" width="100%" />
+\</p>
