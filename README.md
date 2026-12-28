@@ -136,6 +136,91 @@ A full-stack multi-vendor e-commerce application with separate customer, vendor 
 Explore my portfolio to learn more about my skills, projects and development experience.
 
 ---
+## 🚀 Featured Projects
+
+### 🛒 1. DynamoKart – Multi-Vendor E-Commerce & Hyperlocal Delivery Platform
+
+<p align="center">
+  <img src="https://img.shields.io/badge/PROJECT-LIVE-success?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/WEB-APPLICATION-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/ANDROID-AVAILABLE-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
+  <img src="https://img.shields.io/badge/IOS-AVAILABLE-000000?style=for-the-badge&logo=apple&logoColor=white" />
+</p>
+
+**DynamoKart** is a multi-vendor e-commerce and hyperlocal delivery platform designed to connect customers, vendors, administrators and delivery partners through web and mobile applications.
+
+**🌐 Live Platform:**
+
+- 🛍️ Customer Website: https://dynamokart.com/
+- 🏪 Vendor Portal: https://dynamokart.com/vendor/login
+- 👨‍💼 Admin Dashboard: https://dynamokart.com/admin/login
+
+**📱 Mobile Applications:**
+
+- 🤖 Customer App – [Google Play Store](https://play.google.com/store/apps/details?id=com.dynamokart.userapp)
+- 🍎 Customer App – [Apple App Store](https://apps.apple.com/us/app/dynamokart/id6799120782)
+- 🛵 Delivery Partner App – [Google Play Store](https://play.google.com/store/apps/details?id=com.dynamokart.delivery.partner)
+
+**✨ Key Features:**
+
+- Customer registration and authentication.
+- Vendor registration and onboarding.
+- Admin dashboard and platform management.
+- Product, category and inventory management.
+- Shopping cart and checkout.
+- Order management and tracking.
+- Vendor wallet and withdrawal management.
+- Delivery partner management.
+- Hyperlocal delivery support.
+- Mobile application integration.
+- Role-based access and permissions.
+
+**🛠️ Technologies:**
+
+- Frontend: React.js, Next.js, TypeScript
+- Backend: Node.js, NestJS
+- Database: MongoDB
+- API: REST APIs
+- Deployment: Cloud hosting and web deployment
+
+---
+
+### 🛒 2. M-Cart – Multi-Vendor E-Commerce Platform
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Full_Stack-E--Commerce-blueviolet?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Next.js-Frontend-black?style=for-the-badge&logo=next.js" />
+  <img src="https://img.shields.io/badge/NestJS-Backend-E0234E?style=for-the-badge&logo=nestjs" />
+  <img src="https://img.shields.io/badge/MongoDB-Database-47A248?style=for-the-badge&logo=mongodb" />
+</p>
+
+A full-stack multi-vendor e-commerce application with separate customer, vendor and admin functionalities.
+
+**Technologies Used:**
+
+- Frontend: React.js, Next.js, TypeScript
+- Backend: Node.js, NestJS
+- Database: MongoDB
+- API: REST APIs
+
+**Key Features:**
+
+- User registration and authentication.
+- Vendor registration and management.
+- Product and category management.
+- Shopping cart and order management.
+- Admin and vendor dashboards.
+- Role-based access control.
+- Product inventory management.
+- Order processing and delivery management.
+
+**Project Links:**
+
+- 🌐 [Live Demo](https://m-cart-fed.netlify.app/)
+- 🎨 [Frontend Repository](https://github.com/1Mallesh/m-cart-next-fed-)
+- ⚙️ [Backend Repository](https://github.com/1Mallesh/m-cart-nest-bed)
+
+---
 
 ## 📊 GitHub Statistics
 
