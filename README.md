@@ -1,18 +1,32 @@
 # 👋 Hi, I'm Mallesh N
 
-\<h3 align="center">🚀 Full Stack Developer | React.js | Next.js | Node.js | NestJS\</h3>
+<h3 align="center">🚀 Full Stack Developer | React.js | Next.js | Node.js | NestJS</h3>
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=750&lines=Full+Stack+JavaScript+Developer;React.js+%7C+Next.js+Developer;Node.js+%7C+NestJS+Developer;MongoDB+%7C+REST+API+Developer;Building+Scalable+Web+Applications](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=24\&pause=1000\&color=00F7FF\&center=true\&vCenter=true\&width=750\&lines=Full+Stack+JavaScript+Developer;React.js+%7C+Next.js+Developer;Node.js+%7C+NestJS+Developer;MongoDB+%7C+REST+API+Developer;Building+Scalable+Web+Applications)" alt="Animated Typing SVG" /> \</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=750&lines=Full+Stack+JavaScript+Developer;React.js+%7C+Next.js+Developer;Node.js+%7C+NestJS+Developer;MongoDB+%7C+REST+API+Developer;Building+Scalable+Web+Applications" alt="Animated Typing SVG" />
+</p>
 
-\<p align="center">   \<a href="[https://malleshportfolio-next-js-mongodb.netlify.app/](https://malleshportfolio-next-js-mongodb.netlify.app/)">     \<img src="[https://img.shields.io/badge/🌐\_Portfolio-Visit_Website-00C7B7?style=for-the-badge](https://img.shields.io/badge/🌐_Portfolio-Visit_Website-00C7B7?style=for-the-badge)" />   \</a>   \<a href="[https://github.com/1Mallesh](https://github.com/1Mallesh)">     \<img src="[https://img.shields.io/badge/GitHub-1Mallesh-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-1Mallesh-181717?style=for-the-badge\&logo=github)" />   \</a>   \<a href="mailto\:malleshbitm460\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+<p align="center">
+  <a href="https://malleshportfolio-next-js-mongodb.netlify.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit_Website-00C7B7?style=for-the-badge&logo=googlechrome" />
+  </a>
+  <a href="https://github.com/1Mallesh">
+    <img src="https://img.shields.io/badge/GitHub-1Mallesh-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="mailto:malleshbitm460@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
 
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=1Mallesh&label=Profile%20Views&color=blueviolet&style=for-the-badge](https://komarev.com/ghpvc/?username=1Mallesh\&label=Profile%20Views\&color=blueviolet\&style=for-the-badge)" /> \</p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=1Mallesh&label=Profile%20Views&color=blueviolet&style=for-the-badge" />
+</p>
 
 ---
 
 ## 🧑‍💻 About Me
 
-\<img align="right" alt="Coding Animation" width="300" src="[https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)" />
+<img align="right" alt="Coding Animation" width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
 
 - 👨‍💻 Full Stack JavaScript Developer.
 - ⚛️ Experienced in React.js and Next.js.
@@ -24,7 +38,7 @@
 - 🤖 Exploring AI-powered development tools.
 - 🌱 Always learning and improving my development skills.
 
-\<br clear="right"/>
+<br clear="right"/>
 
 ---
 
@@ -32,59 +46,35 @@
 
 ### 🎨 Frontend Development
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,redux,tailwind,bootstrap&theme=dark](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,redux,tailwind,bootstrap\&theme=dark)" />
-\</p>
-
-
-
-\
-
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,redux,tailwind,bootstrap&theme=dark" alt="Frontend Technologies" />
+</p>
 
 ### ⚙️ Backend Development
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,nestjs,express,npm&theme=dark](https://skillicons.dev/icons?i=nodejs,nestjs,express,npm\&theme=dark)" />
-\</p>
-
-
-
-\
-
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,npm&theme=dark" alt="Backend Technologies" />
+</p>
 
 ### 🗄️ Database Technologies
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis&theme=dark](https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis\&theme=dark)" />
-\</p>
-
-
-\
-
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis&theme=dark" alt="Database Technologies" />
+</p>
 
 ### ☁️ Cloud & DevOps
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=aws,docker,kubernetes,linux,git,github,githubactions,vercel,netlify&theme=dark](https://skillicons.dev/icons?i=aws,docker,kubernetes,linux,git,github,githubactions,vercel,netlify\&theme=dark)" />
-\</p>
-
-
-
-\
-
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,linux,git,github,githubactions,vercel,netlify&theme=dark" alt="Cloud and DevOps Technologies" />
+</p>
 
 ### 🤖 AI & Development Tools
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=vscode,figma,postman&theme=dark](https://skillicons.dev/icons?i=vscode,figma,postman\&theme=dark)" />
-&#x20; \<img src="[https://cdn.simpleicons.org/openai/74AA9C](https://cdn.simpleicons.org/openai/74AA9C)" width="48" height="48" alt="OpenAI" />
-&#x20; \<img src="[https://cdn.simpleicons.org/anthropic/D97757](https://cdn.simpleicons.org/anthropic/D97757)" width="48" height="48" alt="Claude" />
-\</p>
-
-
-
-\
-
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=vscode,figma,postman&theme=dark" alt="Development Tools" />
+  <img src="https://cdn.simpleicons.org/openai/74AA9C" width="48" height="48" alt="OpenAI" />
+  <img src="https://cdn.simpleicons.org/anthropic/D97757" width="48" height="48" alt="Claude AI" />
+</p>
 
 ---
 
@@ -92,12 +82,12 @@
 
 ### 🛒 M-Cart – Multi-Vendor E-Commerce Platform
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Full_Stack-E--Commerce-blueviolet?style=for-the-badge](https://img.shields.io/badge/Full_Stack-E--Commerce-blueviolet?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Next.js-Frontend-black?style=for-the-badge&logo=next.js](https://img.shields.io/badge/Next.js-Frontend-black?style=for-the-badge\&logo=next.js)" />
-&#x20; \<img src="[https://img.shields.io/badge/NestJS-Backend-E0234E?style=for-the-badge&logo=nestjs](https://img.shields.io/badge/NestJS-Backend-E0234E?style=for-the-badge\&logo=nestjs)" />
-&#x20; \<img src="[https://img.shields.io/badge/MongoDB-Database-47A248?style=for-the-badge&logo=mongodb](https://img.shields.io/badge/MongoDB-Database-47A248?style=for-the-badge\&logo=mongodb)" />
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Full_Stack-E--Commerce-blueviolet?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Next.js-Frontend-black?style=for-the-badge&logo=next.js" />
+  <img src="https://img.shields.io/badge/NestJS-Backend-E0234E?style=for-the-badge&logo=nestjs" />
+  <img src="https://img.shields.io/badge/MongoDB-Database-47A248?style=for-the-badge&logo=mongodb" />
+</p>
 
 A full-stack multi-vendor e-commerce application with separate customer, vendor and admin functionalities.
 
@@ -121,27 +111,27 @@ A full-stack multi-vendor e-commerce application with separate customer, vendor 
 
 **Project Links:**
 
-\<p align="left">
-&#x20; \<a href="[https://m-cart-fed.netlify.app/](https://m-cart-fed.netlify.app/)">
-&#x20;   \<img src="[https://img.shields.io/badge/🌐\_Live_Demo-Visit_Now-00C7B7?style=for-the-badge](https://img.shields.io/badge/🌐_Live_Demo-Visit_Now-00C7B7?style=for-the-badge)" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/1Mallesh/m-cart-next-fed-](https://github.com/1Mallesh/m-cart-next-fed-)">
-&#x20;   \<img src="[https://img.shields.io/badge/Frontend-Source_Code-000000?style=for-the-badge&logo=github](https://img.shields.io/badge/Frontend-Source_Code-000000?style=for-the-badge\&logo=github)" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/1Mallesh/m-cart-nest-bed](https://github.com/1Mallesh/m-cart-nest-bed)">
-&#x20;   \<img src="[https://img.shields.io/badge/Backend-Source_Code-E0234E?style=for-the-badge&logo=github](https://img.shields.io/badge/Backend-Source_Code-E0234E?style=for-the-badge\&logo=github)" />
-&#x20; \</a>
-\</p>
+<p align="left">
+  <a href="https://m-cart-fed.netlify.app/">
+    <img src="https://img.shields.io/badge/Live_Demo-Visit_Now-00C7B7?style=for-the-badge&logo=googlechrome" />
+  </a>
+  <a href="https://github.com/1Mallesh/m-cart-next-fed-">
+    <img src="https://img.shields.io/badge/Frontend-Source_Code-000000?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://github.com/1Mallesh/m-cart-nest-bed">
+    <img src="https://img.shields.io/badge/Backend-Source_Code-E0234E?style=for-the-badge&logo=github" />
+  </a>
+</p>
 
 ---
 
 ## 🌐 My Portfolio
 
-\<p align="center">
-&#x20; \<a href="[https://malleshportfolio-next-js-mongodb.netlify.app/](https://malleshportfolio-next-js-mongodb.netlify.app/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Explore_My_Portfolio-Click_Here-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Explore_My_Portfolio-Click_Here-4285F4?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://malleshportfolio-next-js-mongodb.netlify.app/">
+    <img src="https://img.shields.io/badge/Explore_My_Portfolio-Click_Here-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+</p>
 
 Explore my portfolio to learn more about my skills, projects and development experience.
 
@@ -149,30 +139,30 @@ Explore my portfolio to learn more about my skills, projects and development exp
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=1Mallesh&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=1Mallesh\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
-&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=1Mallesh&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=1Mallesh\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-\</p>
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=1Mallesh&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=1Mallesh&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
-\<p align="center">
-&#x20; \<img width="70%" src="[https://streak-stats.demolab.com?user=1Mallesh&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=1Mallesh\&theme=tokyonight\&hide_border=true)" />
-\</p>
+<p align="center">
+  <img width="70%" src="https://streak-stats.demolab.com?user=1Mallesh&theme=tokyonight&hide_border=true" />
+</p>
 
 ---
 
 ## 📈 Contribution Activity
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=1Mallesh&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=1Mallesh\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%" />
-\</p>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=1Mallesh&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+</p>
 
 ---
 
 ## 🐍 Animated GitHub Contribution Snake
 
-\<p align="center">
-&#x20; \<img src="[https://raw.githubusercontent.com/1Mallesh/1Mallesh/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/1Mallesh/1Mallesh/output/github-contribution-grid-snake-dark.svg)" alt="Animated GitHub Contribution Snake" />
-\</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/1Mallesh/1Mallesh/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub Contribution Snake" />
+</p>
 
 ---
 
@@ -190,36 +180,36 @@ Explore my portfolio to learn more about my skills, projects and development exp
 
 ## 🤝 Connect With Me
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/1Mallesh](https://github.com/1Mallesh)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://malleshportfolio-next-js-mongodb.netlify.app/](https://malleshportfolio-next-js-mongodb.netlify.app/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-00C7B7?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-00C7B7?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:malleshbitm460\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://github.com/1Mallesh">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://malleshportfolio-next-js-mongodb.netlify.app/">
+    <img src="https://img.shields.io/badge/Portfolio-00C7B7?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+  <a href="mailto:malleshbitm460@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
 
-\<p align="center">
-&#x20; 📧 \<b>Email:\</b> malleshbitm460\@gmail.com
-&#x20; \<br/>
-&#x20; 💻 \<b>GitHub:\</b> \<a href="[https://github.com/1Mallesh](https://github.com/1Mallesh)">1Mallesh\</a>
-&#x20; \<br/>
-&#x20; 🌐 \<b>Portfolio:\</b> \<a href="[https://malleshportfolio-next-js-mongodb.netlify.app/](https://malleshportfolio-next-js-mongodb.netlify.app/)">Visit Portfolio\</a>
-\</p>
+<p align="center">
+  📧 <b>Email:</b> malleshbitm460@gmail.com
+  <br/>
+  💻 <b>GitHub:</b> <a href="https://github.com/1Mallesh">1Mallesh</a>
+  <br/>
+  🌐 <b>Portfolio:</b> <a href="https://malleshportfolio-next-js-mongodb.netlify.app/">Visit Portfolio</a>
+</p>
 
 ---
 
-\<h3 align="center">💡 Developer Mindset\</h3>
+<h3 align="center">💡 Developer Mindset</h3>
 
-\<p align="center">
-&#x20; \<i>"Building scalable applications, solving real-world problems, and learning something new every day."\</i>
-\</p>
+<p align="center">
+  <i>"Building scalable applications, solving real-world problems, and learning something new every day."</i>
+</p>
 
-\<h3 align="center">⭐ Thanks for visiting my GitHub profile!\</h3>
+<h3 align="center">⭐ Thanks for visiting my GitHub profile!</h3>
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&height=100\&section=footer)" width="100%" />
-\</p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" />
+</p>
